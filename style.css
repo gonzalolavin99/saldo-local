@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font: 15px system-ui;
+  background: #f2f4ef;
+  color: #163b35;
+}
+main {
+  max-width: 1100px;
+  padding: 24px;
+  margin: auto;
+}
+header,
+section,
+nav,
+.pair {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  border-bottom: 1px solid #cdd7d0;
+  padding-bottom: 22px;
+}
+b {
+  font-size: 26px;
+  letter-spacing: -1px;
+}
+span,
+small,
+label,
+p {
+  color: #526d63;
+  font-size: 14px;
+}
+small {
+  font: bold 12px monospace;
+  letter-spacing: 1.4px;
+}
+strong {
+  display: block;
+  font-size: 54px;
+  letter-spacing: -2px;
+}
+h1 {
+  font-size: clamp(25px, 4vw, 38px);
+  letter-spacing: -1.6px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+.layout > * {
+  min-width: 0;
+}
+article,
+details {
+  background: white;
+  border: 1px solid #d7e0da;
+  border-radius: 18px;
+  padding: 24px;
+}
+details {
+  margin-top: 12px;
+}
+summary,
+button {
+  cursor: pointer;
+}
+form,
+label {
+  display: grid;
+  gap: 9px;
+}
+form,
+nav {
+  margin-top: 18px;
+}
+button,
+input,
+select,
+a {
+  font: inherit;
+  color: inherit;
+  background: #eef3f0;
+  border: 0;
+  padding: 11px;
+  border-radius: 9px;
+  min-width: 0;
+}
+input,
+select {
+  width: 100%;
+}
+button:hover,
+a:hover {
+  background: #c9e9da;
+}
+.active {
+  background: #115646;
+  color: white;
+}
+.active:hover {
+  background: #173e34;
+}
+nav > *,
+.pair > * {
+  flex: 1;
+  min-width: 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+td,
+th {
+  padding: 15px 10px;
+  border-top: 1px solid #e4eae6;
+}
+th {
+  font-size: 13px;
+  color: #62736d;
+}
+output {
+  display: block;
+  padding: 10px;
+  color: #934020;
+}
+.scroll {
+  overflow: auto;
+}
+a {
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 100%;
+  }
+  main {
+    padding: 14px;
+  }
+  article {
+    padding: 16px;
+  }
+  nav {
+    gap: 4px;
+  }
+  nav button {
+    padding: 9px 3px;
+  }
+}
